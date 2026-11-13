@@ -259,7 +259,7 @@ export default function Projects() {
               key={c}
               onClick={() => setFilter(c)}
               aria-pressed={filter === c}
-              className={`rounded-full border px-3.5 py-1.5 font-mono text-[11px] transition-colors ${
+              className={`rounded-full border px-3.5 py-2.5 font-mono text-xs transition-colors md:py-1.5 ${
                 filter === c
                   ? "border-primary/50 bg-primary/10 text-primary dark:border-dark-primary/50 dark:bg-dark-primary/10 dark:text-dark-primary"
                   : "border-border text-text-dim hover:text-text-primary dark:border-dark-border dark:text-dark-text-dim dark:hover:text-dark-text-primary"

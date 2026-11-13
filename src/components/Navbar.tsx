@@ -91,11 +91,11 @@ export default function Navbar() {
             onClick={(e) => handleNavClick(e, "home")}
             className="flex items-center gap-2 rounded-full px-2 py-1 font-mono text-sm font-semibold tracking-[-0.02em] text-primary transition-opacity hover:opacity-80 dark:text-dark-primary"
           >
-            jaai.dev
+            arcticquests.dev
           </a>
 
           {/* Desktop links */}
-          <ul className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 md:flex">
+          <ul className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 lg:flex">
             {NAV_LINKS.map((l) => (
               <li key={l.href} className="relative">
                 <a
@@ -120,13 +120,13 @@ export default function Navbar() {
             ))}
           </ul>
 
-          <div className="hidden items-center gap-2 md:flex">
+          <div className="hidden items-center gap-2 lg:flex">
             <ProfileSwitch />
             <ThemeToggle />
           </div>
 
           <button
-            className="flex h-8 w-8 items-center justify-center text-text-dim hover:text-text-primary dark:text-dark-text-dim dark:hover:text-dark-text-primary md:hidden"
+            className="col-start-3 flex h-8 w-8 items-center justify-center text-text-dim hover:text-text-primary dark:text-dark-text-dim dark:hover:text-dark-text-primary lg:hidden"
             onClick={() => setOpen((o) => !o)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
@@ -142,7 +142,7 @@ export default function Navbar() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.18 }}
-              className="glass mt-2 flex flex-col gap-1 rounded-2xl p-3 md:hidden"
+              className="glass mt-2 flex flex-col gap-1 rounded-2xl p-3 lg:hidden"
             >
               {NAV_LINKS.map((l) => (
                 <a

@@ -114,6 +114,27 @@ export const EXPERIENCE: ExperienceEntry[] = [
   },
 ];
 
+export const STUDIO_EXPERIENCE: ExperienceEntry[] = [
+  {
+    period: "2024",
+    title: "ArcticQuests founded",
+    description:
+      "Launched to bring custom Minecraft mods, web apps, and open-source work under one studio name.",
+  },
+  {
+    period: "2025",
+    title: "Studio site launched",
+    description:
+      "Built a shared portfolio and studio site to present services, projects, and published mods in one place.",
+  },
+  {
+    period: "Now",
+    title: "Open for projects",
+    description:
+      "12 published mods with 120K+ downloads across Modrinth and CurseForge. Taking on custom mods, web development, and open-source consulting.",
+  },
+];
+
 export interface Project {
   title: string;
   desc: string;
@@ -131,7 +152,7 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     title: "dev-overflow",
-    desc: "Too much code, not enough coffee. Our portfolio showcasing projects and open-source work.",
+    desc: "Too much code, not enough coffee. My portfolio showcasing projects and open-source work.",
     tags: ["React", "TypeScript", "Tailwind"],
     href: "https://github.com/JaaiDead/dev-overflow",
     demo: "https://arcticquests.dev",

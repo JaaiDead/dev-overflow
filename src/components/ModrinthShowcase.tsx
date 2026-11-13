@@ -25,8 +25,8 @@ export default function ModrinthShowcase() {
             Live from Modrinth
           </h2>
           <p className="mt-4 max-w-2xl font-body text-sm leading-relaxed text-text-dim dark:text-dark-text-dim">
-            Team projects and releases from the Minecraft ecosystem, pulled from the public profile
-            so the showcase stays current. These are team efforts, not solo releases.
+            Projects and releases from the Minecraft ecosystem, pulled from the public profile so
+            the showcase stays current.
           </p>
         </motion.div>
 

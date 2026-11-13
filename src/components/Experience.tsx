@@ -1,7 +1,26 @@
 import { motion } from "framer-motion";
-import { EXPERIENCE } from "../data";
+import { EXPERIENCE, STUDIO_EXPERIENCE } from "../data";
+import { useProfile } from "../contexts/ProfileContext";
+
+const COPY = {
+  personal: {
+    title: "From learning to contributing",
+    intro:
+      "A short timeline of how Minecraft modding became a way to learn, publish, and contribute back.",
+  },
+  business: {
+    title: "The ArcticQuests story",
+    intro:
+      "How the studio grew from a modding hobby into a place to build mods, sites, and tools for others.",
+  },
+};
 
 export default function Experience() {
+  const { profile } = useProfile();
+  const isStudio = profile === "business";
+  const entries = isStudio ? STUDIO_EXPERIENCE : EXPERIENCE;
+  const copy = isStudio ? COPY.business : COPY.personal;
+
   return (
     <section
       id="experience"
@@ -20,11 +39,10 @@ export default function Experience() {
             id="experience-title"
             className="font-display text-4xl font-bold tracking-tight text-text-primary dark:text-dark-text-primary md:text-5xl"
           >
-            From learning to contributing
+            {copy.title}
           </h2>
           <p className="mt-4 max-w-2xl font-body text-base leading-relaxed text-text-dim dark:text-dark-text-dim">
-            A short timeline of how Minecraft modding became a way to learn, publish, and contribute
-            back.
+            {copy.intro}
           </p>
         </motion.div>
 
@@ -32,9 +50,9 @@ export default function Experience() {
           <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gradient-to-b from-primary via-secondary to-transparent dark:from-dark-primary dark:via-dark-secondary" />
 
           <div className="space-y-10">
-            {EXPERIENCE.map((entry, i) => (
+            {entries.map((entry, i) => (
               <motion.div
-                key={entry.title}
+                key={`${profile}-${entry.title}`}
                 initial={{ opacity: 0, x: -16 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
